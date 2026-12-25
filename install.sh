@@ -156,3 +156,9 @@ echo
 echo "  或指定数据库根启动："
 echo "    TMSU_ROOT=/path/to/root tmsu-studio"
 echo
+
+# ---------- 8. 安装依赖 ----------
+# qt.qpa.plugin: From 6.5.0, xcb-cursor0 or libxcb-cursor0 is needed to load the Qt xcb platform plugin.
+# qt.qpa.plugin: Could not load the Qt platform plugin "xcb" in "" even though it was found.
+# This application failed to start because no Qt platform plugin could be initialized. Reinstalling the application may fix this problem.
+sudo apt install -y libxcb-cursor0
